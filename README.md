@@ -14,7 +14,7 @@ This repository contains the **Next.js client**. The Express/MongoDB API lives i
 - **Server repository:** https://github.com/caresync/caresync-server
 - **API health check:** https://caresync-api-liard.vercel.app/api/health
 
-> **Deployment status:** live on Vercel. The Next.js client is deployed at **https://caresync-health-six.vercel.app** with `NEXT_PUBLIC_API_URL=https://caresync-api-liard.vercel.app/api`, and the Express API runs as a Vercel serverless function backed by MongoDB Atlas (seeded demo data). The live deployment uses the built-in demo payment gateway and built-in AI triage because SSLCommerz, Gemini and Google OAuth keys are not set there. Run both apps locally using the steps below for local development.
+> **Deployment status:** live on Vercel. The Next.js client is deployed at **https://caresync-health-six.vercel.app** with `NEXT_PUBLIC_API_URL=https://caresync-api-liard.vercel.app/api`, and the Express API runs as a Vercel serverless function backed by MongoDB Atlas (seeded demo data). The live AI Health Assistant is powered by Google Gemini (`gemini-3.5-flash-lite`); payments use the built-in demo gateway because SSLCommerz sandbox keys are not set there. Run both apps locally using the steps below for local development.
 
 ## Test Credentials
 
