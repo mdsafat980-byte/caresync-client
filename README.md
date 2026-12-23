@@ -9,12 +9,12 @@ CareSync is a full-stack telehealth and specialist care booking platform for Ban
 
 This repository contains the **Next.js client**. The Express/MongoDB API lives in the companion server repository.
 
-- **Live app:** https://caresync-health.vercel.app
-- **API base URL:** https://caresync-api.onrender.com/api
+- **Live app:** https://caresync-health-six.vercel.app
+- **API base URL:** https://caresync-api-liard.vercel.app/api
 - **Server repository:** https://github.com/caresync/caresync-server
-- **API health check:** https://caresync-api.onrender.com/api/health
+- **API health check:** https://caresync-api-liard.vercel.app/api/health
 
-> **Deployment status:** the URLs above are the configured production targets (see `server/render.yaml` and Vercel settings). No live deployment was performed as part of this submission because hosting credentials were not available — run both apps locally using the steps below.
+> **Deployment status:** live on Vercel. The Next.js client is deployed at **https://caresync-health-six.vercel.app** with `NEXT_PUBLIC_API_URL=https://caresync-api-liard.vercel.app/api`, and the Express API runs as a Vercel serverless function backed by MongoDB Atlas (seeded demo data). The live deployment uses the built-in demo payment gateway and built-in AI triage because SSLCommerz, Gemini and Google OAuth keys are not set there. Run both apps locally using the steps below for local development.
 
 ## Test Credentials
 
