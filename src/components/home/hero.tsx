@@ -9,7 +9,6 @@ import {
   BadgeCheck,
   CalendarCheck,
   Check,
-  CreditCard,
   FileText,
   Search,
   ShieldCheck,
@@ -279,8 +278,8 @@ export function Hero() {
                 <ShieldCheck className="h-4.5 w-4.5" aria-hidden="true" />
               </span>
               <div>
-                <p className="text-xs font-extrabold text-foreground">Payment secured</p>
-                <p className="text-[11px] text-muted-foreground">SSLCommerz protected checkout</p>
+                <p className="text-xs font-extrabold text-foreground">Payment options</p>
+                <p className="text-[11px] text-muted-foreground">SSLCommerz or demo checkout</p>
               </div>
             </motion.div>
 

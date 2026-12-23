@@ -218,9 +218,9 @@ export const HOW_IT_WORKS_STEPS = [
     title: "Instant Payment",
     subtitle: "Secure, verified checkout",
     detail:
-      "Pay the exact consultation fee through SSLCommerz's secure gateway. SSLCommerz validates every transaction before your booking is confirmed and a receipt is stored.",
+      "The payment method depends on the deployment: SSLCommerz when gateway credentials are configured, or CareSync's clearly labelled Demo Checkout otherwise. Successful payments are recorded with an invoice.",
     icon: "CreditCard",
-    points: ["SSLCommerz sandbox / secure live gateway", "Instant confirmation and downloadable invoice", "Automatic refund record if you cancel"],
+    points: ["SSLCommerz when configured; demo checkout otherwise", "Instant confirmation and downloadable invoice", "Refund records for cancelled appointments"],
   },
   {
     step: "04",
@@ -244,7 +244,7 @@ export const FAQS = [
   },
   {
     q: "Which payment methods can I use?",
-    a: "When SSLCommerz is configured, you can pay with bKash, Nagad, Rocket, Visa, Mastercard or internet banking on SSLCommerz's PCI-DSS compliant checkout. In local development without gateway credentials, CareSync uses a clearly marked Demo Checkout so you can test the full flow safely.",
+    a: "When SSLCommerz is configured, you can pay with bKash, Nagad, Rocket, Visa, Mastercard or internet banking on SSLCommerz's checkout. If gateway credentials are absent, CareSync uses a clearly labelled Demo Checkout; demo outcomes are simulated and do not collect real payments.",
   },
   {
     q: "Can I cancel my appointment and get a refund?",
